@@ -1,4 +1,4 @@
-# MWAM Master
+# MWAM
 
 MWAM is the official experimental codebase for the paper *Inhibiting Watermark Removal with Transferable Adversarial Perturbations*. It contains attack and evaluation scripts, the target models, and integrated attack methods, etc.
 
